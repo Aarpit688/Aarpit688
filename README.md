@@ -1,24 +1,31 @@
-<h1 align="center">Hi 👋, I'm Arpit Agarwal</h1>
-<h3 align="center">A passionate Frontend Developer from India</h3>
+# Hi, I'm Arpit Agarwal
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aarpit688&label=Profile%20views&color=0e75b6&style=flat" alt="aarpit688" /> </p>
+Full stack developer from Kanpur, India. I build web apps end to end with the MERN stack and Next.js, from the database and REST APIs to the React front end and deployment.
 
-- 🌱 I’m currently learning **NodeJS**
+## What I'm building
 
-- 💬 Ask me about **HTML, CSS, JavaScript, React, Tailwind CSS**
+- **Ace Global Logistics platform:** courier booking with a customer portal and an admin panel: OTP sign-up, document checks, rate calculator, spot pricing, wallet and booking tracking.
+- **An all-in-one business suite:** marketing, HRMS, sales CRM and logistics in one place.
+- **Open source:** [importing Postman OAuth 2.0 grant types in Hoppscotch](https://github.com/hoppscotch/hoppscotch/pull/6913).
 
-- 📫 How to reach me **aarpit688@gmail.com**
+## Featured projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/arpitag30043479" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="arpitag30043479" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/arpit-agarwal-codes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arpit-agarwal-codes" height="30" width="40" /></a>
-<a href="https://instagram.com/arpit_4283" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="arpit_4283" height="30" width="40" /></a>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| [logistics](https://github.com/Aarpit688/logistics) · [live](https://logistics-one-phi.vercel.app) | Courier booking platform with customer and admin apps | React, Node, Express, MongoDB, Twilio, Cloudinary |
+| [Prescripto](https://github.com/Aarpit688/Prescripto-Doctor-Appointment-App) | Doctor appointments with patient, doctor and admin panels and online payment | MERN, Razorpay, Cloudinary, JWT |
+| [Food-Delivery-App](https://github.com/Aarpit688/Food-Delivery-App) · [live](https://food-delivery-frontend-aeb7.onrender.com) | Food ordering with cart, Stripe checkout and an admin panel | MERN, Stripe, Multer, JWT |
+| [ellordigital](https://github.com/Aarpit688/ellordigital) · [live](https://ellordigital.vercel.app) | Agency site with lead capture and newsletter API in one Next.js deploy | Next.js 15, TypeScript, MongoDB, Tailwind |
+| [FXCElite](https://github.com/Aarpit688/FXCElite) · [live](https://fxc-elite.vercel.app) | Trading platform with auth, dashboard and real-time features | React, TypeScript, Express, MongoDB, Socket.io |
+| [Portfolio](https://github.com/Aarpit688/Portfolio_new) · [live](https://portfolio-new-two-fawn.vercel.app) | My portfolio | Next.js, Tailwind CSS |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+## Tech I work with
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aarpit688&show_icons=true&locale=en" alt="aarpit688" /></p>
+**Front end:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux Toolkit, Framer Motion, GSAP, Three.js
+**Back end:** Node.js, Express, REST APIs, JWT auth, Socket.io, Nodemailer, Multer
+**Data and services:** MongoDB, Mongoose, Cloudinary, Stripe, Razorpay, Twilio
+**Deploy:** Vercel, Render
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aarpit688&" alt="aarpit688" /></p>
+## Reach me
+
+[LinkedIn](https://linkedin.com/in/arpit-agarwal-codes) · aarpit688@gmail.com

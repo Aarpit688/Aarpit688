@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://portfolio-new-two-fawn.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN+%2B+Next.js);Building+logistics%2C+CRM+and+HRMS+platforms;Open+source+contributor;Turning+ideas+into+production+web+apps" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN+%2B+Next.js);Building+logistics%2C+CRM+and+HRMS+platforms;Open+source+contributor;Turning+ideas+into+production+web+apps" alt="Typing intro" />
   </a>
 </p>
 
@@ -63,16 +63,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aarpit688&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarpit688&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aarpit688&show_icons=true&count_private=true&hide=stars,issues&hide_rank=true&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarpit688&layout=compact&langs_count=8&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=aarpit688&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/38BDF8/aarpit688" alt="Contribution chart" />
+  <img src="https://streak-stats.demolab.com/?user=aarpit688&background=161b22&hide_border=true&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=ffffff&currStreakLabel=58a6ff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
 <!-- Footer -->

@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aarpit688&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/38BDF8/aarpit688" alt="Contribution chart" />
 </p>
 
 <!-- Footer -->
